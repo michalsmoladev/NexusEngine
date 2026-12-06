@@ -1,4 +1,4 @@
-package pl.michalsmola.nexus_engine;
+package pl.michalsmola.nexus;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

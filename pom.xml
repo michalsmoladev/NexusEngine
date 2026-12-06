@@ -30,4 +30,20 @@
 		<module>nexus-server</module>
 	</modules>
 
+	<dependencyManagement>
+		<dependencies>
+			<dependency>
+				<groupId>pl.michalsmola</groupId>
+				<artifactId>nexus-core</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+
+			<dependency>
+				<groupId>pl.michalsmola</groupId>
+				<artifactId>nexus-persistence</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+		</dependencies>
+	</dependencyManagement>
+
 </project>

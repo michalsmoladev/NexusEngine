@@ -35,6 +35,16 @@
             <artifactId>spring-boot-starter-webmvc-test</artifactId>
             <scope>test</scope>
         </dependency>
+
+        <dependency>
+            <groupId>pl.michalsmola</groupId>
+            <artifactId>nexus-core</artifactId>
+        </dependency>
+
+        <dependency>
+            <groupId>pl.michalsmola</groupId>
+            <artifactId>nexus-persistence</artifactId>
+        </dependency>
     </dependencies>
 
     <build>
